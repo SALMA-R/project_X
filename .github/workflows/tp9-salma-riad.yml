@@ -9,6 +9,13 @@ on:
   pull_request:
     paths: ["TPs/TP9_Salma_Riad/**", ".github/workflows/tp9-salma-riad.yml"]
 
+permissions:
+  contents: read
+
+concurrency:
+  group: tp9-salma-riad-${{ github.ref }}
+  cancel-in-progress: true
+
 defaults:
   run:
     working-directory: TPs/TP9_Salma_Riad          # le projet est dans ce dossier du dépôt

@@ -30,8 +30,9 @@ def main():
         if not name:
             continue
         path = Path(name)
-        if path.name == ".env" or any(part in {".venv", "index", "__pycache__", ".pytest_cache", ".ruff_cache"}
-                                       for part in path.parts):
+        if (path.name == ".env" or (path.name.startswith(".env.") and path.name != ".env.example")
+                or path.suffix in {".tmp", ".log", ".pyc"} or any(part in {".git", ".venv", "index", "logs", "mlruns", "__pycache__", ".pytest_cache", ".ruff_cache"}
+                                       for part in path.parts)):
             forbidden.append(name)
         data = git("show", ":" + name)
         if any(secret in data for secret in secrets) or any(re.search(pattern, data) for pattern in patterns):

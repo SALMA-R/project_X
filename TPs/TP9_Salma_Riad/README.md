@@ -128,9 +128,9 @@ L'image ne contient ni le modèle, ni les données, ni la clé : ils arrivent au
 
 ## Intégration continue, déploiement et surveillance (TP7)
 
-Le fichier `.github/workflows/ci.yml` est à la **racine du dépôt** (GitHub ne le lit pas ailleurs).
+Le fichier `.github/workflows/tp9-salma-riad.yml` est à la **racine du dépôt** (GitHub ne le lit pas ailleurs).
 À chaque push et pull request, GitHub Actions lance : `ruff check`, l'entraînement, `pytest`, `docker build`.
-Un tag `v*` publie en plus l'image sur `ghcr.io/<compte>/maintai:<tag>`.
+Un tag `vtp9-salma-*` publie en plus l'image sur `ghcr.io/<compte>/maintai-salma-riad:<tag>`.
 
 ```bash
 git tag v0.5.0 && git push origin v0.5.0       # publie ghcr.io/<compte>/maintai:v0.5.0
@@ -226,6 +226,6 @@ data/sensors.csv.dvc  version des données suivie par DVC (TP5)
 Dockerfile          recette de l'image (TP6)
 compose.yaml        l'API et l'interface en deux conteneurs (TP6)
 requirements-docker.txt  bibliothèques de l'image, versions figées (TP6)
-.github/workflows/ci.yml le pipeline CI (TP7), à la racine du dépôt
+.github/workflows/tp9-salma-riad.yml le pipeline CI (TP7), à la racine du dépôt
 deploy/             compose.yaml et .env.example de la machine de déploiement (TP7)
 ```

@@ -19,7 +19,4 @@ contrat_fournisseur_2026.md. Voir les preuves dans `docs/mesures` et `docs/captu
 Limites : des erreurs citées et des refus abusifs demeurent avec le petit modèle ;
 le filtre regex n'est pas universel. Build Docker et CI GitHub non exécutés localement.
 
-Publication dans TPs/TP9_Salma_Riad, depuis main du dépôt TahaBoutahar/project_X.
-Le workflow existant n'est pas modifié ; un workflow tp9-salma-riad dédié est ajouté.
-Le test CI du TP9 pointe vers ce workflow dédié. Le renouvellement des clés reste local.
-La fusion attend une autorisation explicite ; le tag tp9 attend CI verte et fusion.
+Publication : branche `tp9-salma-riad` vers `main`, dossier `TPs/TP9_Salma_Riad`, workflow dédié. Deux clés locales renouvelées le 16 décembre 2026. Fusion en attente d’autorisation explicite ; tag `tp9` vérifié absent et non créé. Voir `PUBLICATION.md`.

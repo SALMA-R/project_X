@@ -38,7 +38,13 @@ def test_workflow_works_in_the_project_folder():
 
 
 def test_workflow_lints_tests_and_builds_the_image():
-    runs = all_runs(workflow())
+    wf = workflow()
+    runs = all_runs(wf)
+    image_steps = wf["jobs"]["image"]["steps"]
+    build = next(step for step in image_steps if "docker build" in step.get("run", ""))
+    assert build["run"].endswith(" .")
+    expected = ROOT.relative_to(repo_root()).as_posix()
+    assert wf["defaults"]["run"]["working-directory"] == expected
     for command in ("pip install -r requirements.txt", "ruff check", "pytest", "docker build"):
         assert command in runs, f"il manque l'étape {command}"
 

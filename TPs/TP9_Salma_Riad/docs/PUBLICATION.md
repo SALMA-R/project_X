@@ -23,7 +23,9 @@ La fusion attend une autorisation explicite après validation de la CI. Le lien 
 
 ## Vérifications locales
 
-- 102 passed, 4 warnings in 45.90s.
+- 102 passed, 4 warnings in 43.93s.
 - Ruff : All checks passed.
 - pip check : No broken requirements found.
 - Le dossier et le workflow sont les seuls chemins ajoutés.
+
+Contrôle actualisé le 16 décembre 2026 : deux clés locales renouvelées, aucune API locale en écoute sur 8000/8501 lors du contrôle. Les cinq captures ont été inspectées : champs de clés masqués. Le workflow dédié limite les droits par défaut à la lecture et annule les exécutions dépassées de sa propre branche. Le test CI vérifie aussi le contexte Docker hérité du dossier de travail.

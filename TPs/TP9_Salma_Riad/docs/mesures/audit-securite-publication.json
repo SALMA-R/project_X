@@ -1,10 +1,10 @@
 {
-  "staged_files": 106,
+  "staged_files": 107,
   "python_files_parsed": 44,
   "active_keys_present_distinct": true,
   "staged_secret_hits": [],
   "forbidden_tracked_paths": [],
-  "history_commits_scanned": 0,
+  "history_commits_scanned": 1,
   "history_secret_hits": [],
   "log_secret_hits": [],
   "ignored": {

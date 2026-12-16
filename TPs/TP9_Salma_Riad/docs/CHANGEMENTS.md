@@ -31,8 +31,4 @@ l'index filtré a été reconstruit par l'administrateur (23 morceaux, une phras
 Les services fonctionnent sur les ports locaux 11434, 8000 et 8501. Les journaux,
 modèles, données générées, index et environnement virtuel sont exclus de Git.
 
-Adaptation de publication le 16/12/2026 : copie dans `TPs/TP9_Salma_Riad` du dépôt
-`TahaBoutahar/project_X`, workflow dédié `.github/workflows/tp9-salma-riad.yml`,
-chemin du test CI adapté à ce nouveau fichier, et script d'audit limité au TP9.
-Les workflows et dossiers des autres étudiants restent inchangés.
-Voir `PUBLICATION.md` pour les contrôles de publication, le lien et la CI.
+Publication du 16 décembre 2026 : branche `tp9-salma-riad` issue de main, PR nº 9 ouverte vers main. Voir `PUBLICATION.md`. Fusion en attente d’autorisation explicite ; aucun tag créé et aucun force push.
