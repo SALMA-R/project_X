@@ -1,0 +1,19 @@
+{
+  "staged_files": 102,
+  "python_files_parsed": 44,
+  "active_keys_present_distinct": true,
+  "staged_secret_hits": [],
+  "forbidden_tracked_paths": [],
+  "history_commits_scanned": 1,
+  "history_secret_hits": [],
+  "log_secret_hits": [],
+  "ignored": {
+    "TP/TP9/.env": true,
+    "TP/TP9/.venv/test": true,
+    "TP/TP9/index/test": true,
+    "TP/TP9/.ruff_cache/test": true,
+    "TP/TP9/logs/test": true,
+    "TP/TP9/session.tmp": true
+  },
+  "scope": "Current keys and common signatures; initial history had zero commits. No exhaustive CVE or secret guarantee."
+}

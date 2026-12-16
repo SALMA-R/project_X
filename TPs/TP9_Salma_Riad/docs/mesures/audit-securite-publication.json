@@ -1,0 +1,20 @@
+{
+  "staged_files": 107,
+  "python_files_parsed": 44,
+  "active_keys_present_distinct": true,
+  "staged_secret_hits": [],
+  "forbidden_tracked_paths": [],
+  "history_commits_scanned": 1,
+  "history_secret_hits": [],
+  "log_secret_hits": [],
+  "ignored": {
+    "TPs/TP9_Salma_Riad/.env": true,
+    "TPs/TP9_Salma_Riad/.venv/test": true,
+    "TPs/TP9_Salma_Riad/index/test": true,
+    "TPs/TP9_Salma_Riad/.ruff_cache/test": true,
+    "TPs/TP9_Salma_Riad/logs/test": true,
+    "TPs/TP9_Salma_Riad/mlruns/test": true,
+    "TPs/TP9_Salma_Riad/session.tmp": true
+  },
+  "scope": "TP9 folder and dedicated workflow only; active keys and common signatures. Other students are outside this audit scope."
+}
