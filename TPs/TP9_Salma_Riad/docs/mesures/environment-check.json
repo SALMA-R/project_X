@@ -1,0 +1,12 @@
+{
+  "MAINTAI_API_KEY": {
+    "process_override_present_before_config": false,
+    "user_present": false,
+    "machine_present": false
+  },
+  "MAINTAI_ADMIN_KEY": {
+    "process_override_present_before_config": false,
+    "user_present": false,
+    "machine_present": false
+  }
+}

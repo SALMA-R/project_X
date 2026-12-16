@@ -1,0 +1,11 @@
+{
+  "kind": "incident-retest",
+  "status": 200,
+  "seconds": 3.733,
+  "body": {
+    "machine": "Presse 3",
+    "symptome": "surchauffe",
+    "urgence": 2,
+    "temperature_c": 85.0
+  }
+}

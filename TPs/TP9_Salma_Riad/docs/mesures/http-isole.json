@@ -1,0 +1,34 @@
+[
+  {
+    "case": "missing-predictor",
+    "status": 503,
+    "body": {
+      "detail": "Modèle non chargé : lancez python -m maintai.train puis redémarrez l'API"
+    },
+    "mode": "isolated TestClient"
+  },
+  {
+    "case": "missing-index",
+    "status": 503,
+    "body": {
+      "detail": "Lancez python -m maintai.rag.index"
+    },
+    "mode": "isolated TestClient"
+  },
+  {
+    "case": "invalid-llm-json",
+    "status": 502,
+    "body": {
+      "detail": "Le LLM n'a pas produit de JSON valide"
+    },
+    "mode": "isolated TestClient, simulated invalid output"
+  },
+  {
+    "case": "server-key-unconfigured",
+    "status": 500,
+    "body": {
+      "detail": "MAINTAI_API_KEY n'est pas configurée sur le serveur"
+    },
+    "mode": "isolated TestClient"
+  }
+]
